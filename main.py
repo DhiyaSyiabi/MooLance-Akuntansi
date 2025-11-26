@@ -5,7 +5,6 @@ import binascii
 import os
 import pandas as pd
 from datetime import datetime
-import openpyxl
 from io import BytesIO
 import base64
 from pathlib import Path
